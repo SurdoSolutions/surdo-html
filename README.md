@@ -1,3 +1,7 @@
+# surdo-html
+
+Only html. For now.
+
 # Surdo Solutions HTML website
 
 Plain static HTML. No CSS, JavaScript, framework, dependencies, or build step.

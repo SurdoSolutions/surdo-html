@@ -10,6 +10,6 @@ Passed local checks:
 - Email and social link destinations preserved. External service availability is not guaranteed.
 - Local object format explicitly initialized as SHA-1.
 
-Repository creation was attempted via GitHub API and rejected with HTTP 403, Resource not accessible by integration. Remote visibility, object format, push and Netlify deployment cannot be verified until a remote repository is available. No live domain or hosting settings changed. No browser rendering test performed.
+The earlier repository creation request was rejected with HTTP 403. The user subsequently supplied SurdoSolutions/surdo-html. GitHub metadata confirms it is private; the hash-algorithm API and local Git both confirm SHA-1. Its existing initial commit and README text are preserved. Netlify deployment remains unverified. No live domain or hosting settings changed. No browser rendering test performed.
 
 The existing inert Learn more link now targets About Us. The existing blog permalink is served locally to preserve its links. No contact form is included. Privacy encryption wording is owner-supplied, not independently verified.
